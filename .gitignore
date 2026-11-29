@@ -1,0 +1,18 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Variables de entorno
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Angular
+node_modules/
+dist/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
